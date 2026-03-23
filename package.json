@@ -1,0 +1,20 @@
+{
+  "name": "my-npm-project",
+  "version": "1.2.0",
+  "description": "My first awesome project",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vova/my-npm-project.git"
+  },
+  "keywords": [
+    "test",
+    "learning",
+    "npm"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "Vova",
+  "license": "ISC"
+}
